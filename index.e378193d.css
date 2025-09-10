@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+}
+
+.card {
+  box-sizing: border-box;
+  border: 1px solid #f3f3f3;
+  border-radius: 5px;
+  width: 200px;
+  padding-block: 32px 16px;
+}
+
+.card__image {
+  box-sizing: border-box;
+  margin-bottom: 36px;
+  padding-inline: 19px;
+}
+
+.card__img {
+  width: 100%;
+  height: 134px;
+}
+
+.card__description {
+  padding-inline: 16px;
+}
+
+.card__title {
+  color: #060b35;
+  margin: 0;
+  font-family: Roboto, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+}
+
+.card__code {
+  color: #616070;
+  margin-bottom: 16px;
+  font-family: Roboto, sans-serif;
+  font-size: 10px;
+  display: inline-block;
+}
+
+.card__review {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  display: flex;
+}
+
+.card__review-number {
+  color: #060b35;
+  font-family: Roboto, sans-serif;
+  font-size: 10px;
+}
+
+.card__price {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  display: flex;
+}
+
+.card__price-text {
+  color: #616070;
+  font-family: Roboto, sans-serif;
+  font-size: 12px;
+}
+
+.card__price-value {
+  color: #060b35;
+  font-family: Roboto, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.card__buy {
+  box-sizing: border-box;
+  text-align: center;
+  color: #fff;
+  text-transform: uppercase;
+  background-color: #00acdc;
+  border: 1px solid #0000;
+  border-radius: 5px;
+  height: 40px;
+  padding-block: 12px;
+  font-family: Roboto, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 114.28%;
+  text-decoration: none;
+  display: block;
+}
+
+.card__buy--hover:hover {
+  color: #00acdc;
+  background: #fff;
+  border-color: #00acdc;
+}
+
+.stars {
+  gap: 4px;
+  display: flex;
+}
+
+.stars .star {
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 16px;
+  height: 16px;
+}
+
+.stars--1, .stars--2, .stars--3, .stars--4 {
+  background-image: url("star-active.2be54011.svg");
+}
+
+.stars--5 {
+  background-image: url("star.fa806e3c.svg");
+}
+/*# sourceMappingURL=index.e378193d.css.map */
